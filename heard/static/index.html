@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heard</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23173f35'/><path d='M9 7v18M23 7v18M9 16h14' stroke='%23ffd166' stroke-width='4' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#use">Heard</a>
+  <nav aria-label="Main">
+    <a href="#teach">Teach</a><a href="#check">Check</a><a href="#train">Train</a><a href="#commands">Commands</a><a href="#use">Use</a>
+  </nav>
+  <div class="who"><label for="voice">Voice</label><select id="voice"></select></div>
+</header>
+<p id="model" class="note" role="status" hidden></p>
+<main id="main" tabindex="-1"></main>
+<p id="say" role="status" aria-live="polite"></p>
+<footer>Your recordings stay on this computer. Heard makes mistakes, so don't rely on it for emergencies or medical decisions.</footer>
+<script src="/static/app.js" type="module"></script>
+</body>
+</html>
